@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Sai Rudra
 
-<!--
-**sairudrakalathingal0/sairudrakalathingal0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Electronics and Computer Engineering student at Amrita Vishwa Vidyapeetham, graduating in 2027. I like building things with sensors and data, and explaining how they work.
 
-Here are some ideas to get you started:
+## Projects
+- [Hotel SQL analysis](https://github.com/sairudrakalathingal0/hotel-management-sql-analysis): a PostgreSQL database and branch comparison
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+More projects coming soon.
+
+## Tools
+Python, SQL, PostgreSQL, scikit-learn, ESP32
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/sairudrakalathingal)
